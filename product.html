@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="View product details and purchase premium StrideX footwear."
+    >
+
+    <title>Product | StrideX</title>
+
+    <link rel="stylesheet" href="product.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                Stride<span>X</span>
+            </a>
+
+
+            <nav>
+
+                <a
+                    href="index.html#collection"
+                    class="back-link"
+                >
+                    ← Back to Collection
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================================
+            PRODUCT DETAILS
+        ========================================== -->
+
+        <section class="product-page">
+
+            <div class="container product-layout">
+
+
+                <!-- =====================================
+                    PRODUCT IMAGE
+                ====================================== -->
+
+                <div class="product-image">
+
+                    <img
+                        src="assets/images/hero-shoe1.jpg"
+                        alt="StrideX Velocity X"
+                        id="product-image"
+                    >
+
+                </div>
+
+
+                <!-- =====================================
+                    PRODUCT INFORMATION
+                ====================================== -->
+
+                <div class="product-details">
+
+                    <p
+                        class="eyebrow"
+                        id="product-category"
+                    >
+                        Running
+                    </p>
+
+
+                    <h1 id="product-name">
+                        Velocity X
+                    </h1>
+
+
+                    <p
+                        class="product-price"
+                        id="product-price"
+                    >
+                        $179
+                    </p>
+
+
+                    <p
+                        class="product-description"
+                        id="product-description"
+                    >
+                        A lightweight performance sneaker
+                        designed for comfortable daily runs
+                        and active movement.
+                    </p>
+
+
+                    <!-- =================================
+                        SIZE
+                    ================================== -->
+
+                    <div class="product-option">
+
+                        <div class="option-header">
+
+                            <label for="product-size">
+                                Select Size
+                            </label>
+
+                            <span>
+                                US Sizes
+                            </span>
+
+                        </div>
+
+
+                        <select id="product-size">
+
+                            <option value="">
+                                Choose a size
+                            </option>
+
+                            <option value="7">
+                                7
+                            </option>
+
+                            <option value="8">
+                                8
+                            </option>
+
+                            <option value="9">
+                                9
+                            </option>
+
+                            <option value="10">
+                                10
+                            </option>
+
+                            <option value="11">
+                                11
+                            </option>
+
+                            <option value="12">
+                                12
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- =================================
+                        QUANTITY
+                    ================================== -->
+
+                    <div class="product-option">
+
+                        <div class="option-header">
+
+                            <label>
+                                Quantity
+                            </label>
+
+                        </div>
+
+
+                        <div class="quantity-control">
+
+                            <button
+                                type="button"
+                                id="decrease-quantity"
+                                aria-label="Decrease quantity"
+                            >
+                                −
+                            </button>
+
+
+                            <span id="quantity">
+                                1
+                            </span>
+
+
+                            <button
+                                type="button"
+                                id="increase-quantity"
+                                aria-label="Increase quantity"
+                            >
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- =================================
+                        ACTION BUTTONS
+                    ================================== -->
+
+                    <div class="product-actions">
+
+                        <button
+                            type="button"
+                            class="btn btn-cart"
+                            id="add-to-cart"
+                        >
+                            Add to Cart
+                        </button>
+
+
+                        <button
+                            type="button"
+                            class="btn btn-buy"
+                            id="buy-now"
+                        >
+                            Buy Now
+                        </button>
+
+                    </div>
+
+
+                    <!-- =================================
+                        PRODUCT MESSAGE
+                    ================================== -->
+
+                    <p
+                        id="product-message"
+                        class="product-message"
+                        aria-live="polite"
+                    ></p>
+
+
+                    <!-- =================================
+                        PRODUCT FEATURES
+                    ================================== -->
+
+                    <div class="product-features">
+
+                        <div>
+
+                            <strong>
+                                Free Shipping
+                            </strong>
+
+                            <span>
+                                On orders over $100
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>
+                                Easy Returns
+                            </strong>
+
+                            <span>
+                                30-day return policy
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>
+                                Premium Quality
+                            </strong>
+
+                            <span>
+                                Designed for everyday movement
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <a
+                href="index.html"
+                class="footer-logo"
+            >
+                Stride<span>X</span>
+            </a>
+
+
+            <p>
+                Premium footwear designed for
+                comfort, confidence and everyday
+                performance.
+            </p>
+
+
+            <div class="footer-bottom">
+
+                © 2026 StrideX. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="product.js"></script>
+
+</body>
+
+</html>
