@@ -1398,101 +1398,75 @@ input {
 
 
     /* ==========================================================
-   MOBILE HEADER
-========================================================== */
+       MOBILE HEADER
+    ========================================================== */
 
-.navbar {
-    position: relative;
+    .navbar {
+        position: relative;
+        min-height: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+    }
 
-    min-height: 70px;
-
-    display: flex;
-    align-items: center;
-
-    justify-content: space-between;
-
-    gap: 12px;
-}
-
-/* Hamburger — LEFT SIDE */
-
-.menu-toggle {
-    display: flex;
-
-    order: -1;
-
-    align-items: center;
-    justify-content: center;
-
-    width: 42px;
-    height: 42px;
-
-    flex-shrink: 0;
-
-    border: 0;
-    border-radius: 50%;
-
-    background: var(--black);
-    color: white;
-
-    font-size: 1.15rem;
-
-    cursor: pointer;
-
-    transition:
-        transform 0.25s ease,
-        background 0.25s ease;
-}
-
-.menu-toggle:hover {
-    background: var(--orange);
-
-    transform: translateY(-2px);
-}
-
-/* Keep logo between menu and right-side actions */
-
-.logo {
-    margin-right: auto;
-}
-
-/* Navigation becomes the dropdown */
-
-.navigation {
-    position: static;
-
-    margin: 0;
-}
-
-/* Hide desktop shop button */
-
-.nav-button {
-    display: none;
-}
+    /* Navigation & Hamburger — TOP LEFT */
 
     .navigation {
+        order: -1;
+        position: static;
         margin: 0;
+        display: flex;
+        align-items: center;
     }
 
     .menu-toggle {
-        position: absolute;
-
-        right: 58px;
-        top: 50%;
-
         display: flex;
-
         align-items: center;
         justify-content: center;
-
         width: 42px;
         height: 42px;
+        flex-shrink: 0;
+        border: 0;
+        border-radius: 50%;
+        background: var(--black);
+        color: white;
+        font-size: 1.2rem;
+        line-height: 1;
+        cursor: pointer;
+        transition:
+            transform 0.25s ease,
+            background 0.25s ease;
+    }
 
-        transform: translateY(-50%);
+    .menu-toggle:hover {
+        background: var(--orange);
+        transform: translateY(-2px);
+    }
+
+    /* StrideX Logo on left, directly next to Hamburger */
+
+    .logo {
+        margin-right: auto;
+    }
+
+    /* Actions on right */
+
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-left: auto;
     }
 
     .cart-link {
         margin-left: auto;
+    }
+
+    /* Hide desktop shop button */
+
+    .nav-button {
+        display: none;
     }
 
 
@@ -1501,29 +1475,20 @@ input {
     ========================= */
 
     .nav-links {
-
         position: absolute;
-
         top: 78px;
-        left: 5%;
-        right: 5%;
-
+        left: 0;
+        right: 0;
         display: none;
-
         flex-direction: column;
-
         gap: 0;
-
         padding: 12px;
-
         background: white;
-
         border: 1px solid #e5e5e5;
-
         border-radius: 18px;
-
         box-shadow:
             0 20px 50px rgba(0, 0, 0, 0.12);
+        z-index: 1001;
     }
 
     .nav-links.active {
@@ -1535,18 +1500,10 @@ input {
     }
 
     .nav-links a {
-
         display: block;
-
         width: 100%;
-
         padding: 14px;
-
         font-size: 0.75rem;
-    }
-
-    .nav-button {
-        display: none;
     }
 
 
